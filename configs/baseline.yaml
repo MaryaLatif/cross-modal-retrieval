@@ -1,0 +1,18 @@
+name: baseline
+hypothesis: >
+  Un dual-encoder from scratch (petit CNN + GRU) entraîné avec InfoNCE
+  doit déjà battre le hasard sur Flickr8k, sans atteindre CLIP.
+seed: 42
+data_dir: data/flickr8k
+image_encoder: small_cnn
+embed_dim: 256
+image_size: 128
+augment: false
+batch_size: 64
+lr: 0.001
+weight_decay: 0.0001
+epochs: 12
+temperature: 0.07
+max_len: 32
+min_freq: 2
+num_workers: 0

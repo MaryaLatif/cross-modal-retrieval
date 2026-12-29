@@ -1,0 +1,19 @@
+name: variant_resnet18
+hypothesis: >
+  Un ResNet-18 from scratch capture mieux les objets et la composition
+  qu'un CNN à 4 couches. À données et hyperparamètres identiques,
+  le Recall test devrait monter, au prix d'un entraînement plus lent.
+seed: 42
+data_dir: data/flickr8k
+image_encoder: resnet18
+embed_dim: 256
+image_size: 128
+augment: false
+batch_size: 32
+lr: 0.001
+weight_decay: 0.0001
+epochs: 12
+temperature: 0.07
+max_len: 32
+min_freq: 2
+num_workers: 0
